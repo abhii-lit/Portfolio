@@ -1,0 +1,322 @@
+/* --------- Base Reset --------- */
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #ded1bb;                 /* lighter neutral base */
+  color: #3c2f23;
+  line-height: 1.6;
+}
+
+/* --------- Navbar --------- */
+.vintage-nav {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: linear-gradient(90deg, #4a3728, #5a4634);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4%;
+}
+
+.vintage-nav .logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: #f8f1e1;
+  letter-spacing: 1px;
+}
+
+.vintage-nav .nav-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.vintage-nav .nav-links a {
+  text-decoration: none;
+  color: #f1e8d2;
+  font-weight: 600;
+  position: relative;
+  transition: color 0.3s ease;
+}
+.vintage-nav .nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0; bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #d9b88f;
+  transition: width 0.3s ease;
+}
+.vintage-nav .nav-links a:hover,
+.vintage-nav .nav-links a.active {
+  color: #d9b88f;
+}
+.vintage-nav .nav-links a:hover::after {
+  width: 100%;
+}
+
+/* --- Avatar inside Logo --- */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;            /* space between circle and name */
+}
+
+.logo-avatar {
+  width: 36px;            /* adjust size as you like */
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #d9b88f; /* subtle vintage border */
+  box-shadow: 0 0 6px rgba(0,0,0,0.25);
+}
+
+
+/* --------- Hero Split --------- */
+.hero-split {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 8rem 6% 4rem; /* push content below fixed nav */
+  gap: 5rem;
+  background:
+    radial-gradient(circle at top left, rgba(255,255,255,0.6), transparent 60%),
+    radial-gradient(circle at bottom right, rgba(139,94,60,0.15), transparent 70%);
+}
+
+/* Left: Photo */
+.hero-photo {
+  flex: 0 0 320px;
+  max-width: 320px;
+  position: relative;
+}
+.hero-photo img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 5px solid rgba(90,70,52,0.35);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  animation: floatFrame 6s ease-in-out infinite;
+}
+
+@keyframes floatFrame {
+  0%,100% { transform: translateY(0); }
+  50%     { transform: translateY(-6px); }
+}
+
+/* Right: Text */
+.hero-content {
+  max-width: 560px;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  color: #4a3728;
+  margin-bottom: 0.5rem;
+}
+.tagline {
+  font-size: 1.4rem;
+  color: #6e5440;
+  margin-bottom: 1rem;
+}
+.bio {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #3c2f23;
+  margin-bottom: 2.5rem;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 1.2rem;
+}
+.btn-primary,
+.btn-secondary {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  padding: 12px 30px;
+  border-radius: 40px;
+  text-decoration: none;
+  border: 1px solid #8b5e3c;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background: #8b5e3c;
+  color: #fff;
+}
+.btn-primary:hover {
+  background: #6d462a;
+}
+.btn-secondary {
+  background: transparent;
+  color: #8b5e3c;
+}
+.btn-secondary:hover {
+  background: rgba(139,94,60,0.1);
+}
+
+/* Footer */
+.vintage-footer {
+  background: #4a3728;
+  color: #e2dbc8;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-split { flex-direction: column; text-align: center; padding-top: 7rem; }
+  .hero-content { text-align: center; }
+  .hero-buttons { justify-content: center; }
+}
+@media (max-width: 768px) {
+  .hero-title { font-size: 2.8rem; }
+  .tagline    { font-size: 1.2rem; }
+}
+
+
+/*logo*/
+
+.logo-wrap {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  gap: 0.6rem;
+}
+
+.logo-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(139,94,60,0.4);
+  box-shadow: 0 0 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.logo-wrap:hover .logo-avatar {
+  transform: scale(1.05);
+}
+
+.logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: #8b5e3c;
+}
+
+/* ===== Floating Social Icons ===== */
+.floating-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 2000;
+}
+
+.floating-icons a {
+  width: 45px;
+  height: 45px;
+  background: #5a4634;
+  color: #f8f1e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.floating-icons a:hover {
+  background: #d9b88f;
+  color: #3a2a1a;
+  transform: scale(1.15);
+}
+
+/* ===== Sticky Footer Setup ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /* pushes footer down */
+}
+
+/* Footer Styling */
+.vintage-footer {
+  background: #4a3525;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+
+.floating-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  z-index: 999;
+}
+
+.floating-icons a {
+  background: #4a3728;
+  color: #f8f1e1;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease, background 0.3s ease;
+  position: relative; /* important for tooltip */
+}
+
+/* Hover effects */
+.floating-icons a:hover {
+  background: #d9b88f;
+  color: #4a3728;
+  transform: scale(1.1);
+}
+
+/* Tooltip styling */
+.floating-icons a::after {
+  content: attr(data-tooltip); /* takes text from HTML */
+  position: absolute;
+  right: 60px; /* position tooltip left of icon */
+  top: 50%;
+  transform: translateY(-50%);
+  background: #4a3728;
+  color: #f8f1e1;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+/* Show tooltip on hover */
+.floating-icons a:hover::after {
+  opacity: 1;
+}
+
+

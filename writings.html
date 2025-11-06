@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writings | Abhishek Singh</title>
+  <link rel="stylesheet" href="css/style.css"> <!-- global navbar + footer -->
+  <link rel="stylesheet" href="css/writings.css"> <!-- writings page specific -->
+  <style>
+    /* ===== Poems Section ===== */
+    .writings-section {
+      max-width: 900px;
+      margin: 6rem auto 3rem;
+      padding: 0 1rem;
+      text-align: center;
+    }
+
+    .writings-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: #5a4634;
+      margin-bottom: 0.5rem;
+    }
+
+    .writings-section .intro {
+      font-size: 1rem;
+      color: #7a5f47;
+      margin-bottom: 2rem;
+    }
+
+    .writings-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .poem-card {
+      background: rgba(255, 250, 240, 0.95);
+      border-radius: 20px;
+      padding: 2rem;
+      text-align: center;
+      font-family: 'Georgia', serif;
+      line-height: 1.4;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .poem-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .poem-card h3 {
+      font-size: 1.5rem;
+      color: #4a3728;
+      margin-bottom: 0.3rem;
+    }
+
+    .poem-card span {
+      font-size: 0.85rem;
+      color: #7a5f47;
+      display: block;
+      margin-bottom: 0.8rem;
+    }
+
+    .poem-card .poem-preview {
+      font-size: 1rem;
+      color: #4a3b2c;
+      margin-bottom: 0.8rem;
+    }
+
+    .poem-card .poem-full {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.6s ease, padding 0.6s ease;
+      padding: 0;
+      font-size: 1rem;
+      color: #4a3b2c;
+      text-align: left;
+    }
+
+    .poem-card.expanded .poem-full {
+      max-height: 5000px;
+      padding: 1rem 0;
+    }
+
+    .toggle-poem {
+      background: none;
+      border: none;
+      color: #8b5e3c;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 1rem;
+      font-size: 1rem;
+      transition: color 0.3s ease;
+    }
+
+    .toggle-poem:hover {
+      color: #d9b88f;
+    }
+
+    @media (max-width: 600px) {
+      .writings-section {
+        margin-top: 5rem;
+      }
+      .poem-card {
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <nav class="navbar vintage-nav">
+      <a href="index.html" class="logo">
+        <img src="images/image.png" alt="Avatar" class="logo-avatar">
+        <span>Abhishek Singh</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="writings.html" class="active">Writings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Main ===== -->
+  <main>
+    <section class="writings-section">
+      <h2>🕊️ My Poems & Shayari</h2>
+      <p class="intro">Ehsaas, khayalat aur alfaaz ka safar, jo har lafz mein zinda hai</p>
+
+      <div class="writings-grid">
+
+        <!-- Poem 1 -->
+        <div class="poem-card">
+          <h3>Main Shayar Nahi</h3>
+          <span>October 2024</span>
+          <div class="poem-preview">
+            main shayar nahi… par agar hota,<br>
+            to likhta — in rastein pe girti roshni ka zikr...
+          </div>
+          <div class="poem-full">
+            <p>
+              main shayar nahi…<br>
+              par agar hota,<br>
+              to likhta —<br>
+              in rastein pe girti roshni ka zikr,<br>
+              un logon ka, jo haste hue bhi udaas lagte hain,<br>
+              un khwabon ka, jo subah se pehle mar jaate hain.<br><br>
+
+              main likhta —<br>
+              is sheher ke thake hue darakhton par,<br>
+              un pankhiyon ke naam,<br>
+              jo udne se pehle soch lete hain —<br>
+              aaj hawa sahi bhi hai ya nahi.<br><br>
+
+              main likhta,<br>
+              zindagi ke bare mein —<br>
+              kaise wo dhoop aur chhavn ka ek khel hai,<br>
+              kaise har jeet mein thoda haar basa hai,<br>
+              aur har muskaan ke neeche —<br>
+              thoda aansu bhi chhupa hai.<br><br>
+
+              par main shayar nahi…<br>
+              isliye likhta hoon tum par.<br><br>
+
+              tumhari aankhein —<br>
+              jinmein chand apna noor dhundhta hai,<br>
+              tumhari zulfein —<br>
+              jo raat ko aur gehra bana deti hain.<br>
+              tumhara naam —<br>
+              jo likhne se pehle hi<br>
+              mere lafz sulag uthte hain.<br><br>
+
+              main sochta hoon,<br>
+              agar main waqai likhne wala hota,<br>
+              to duniya ke rangon ka zikr karta,<br>
+              magar tum aayi,<br>
+              to saare rang tum mein simat gaye.<br><br>
+
+              main chahta tha,<br>
+              ke sitaron ke raaz likhu,<br>
+              magar tumhari aankhon mein —<br>
+              wo saara asmaan mil gaya.<br><br>
+
+              main sochta tha,<br>
+              ke dard ko lafzon mein dhaloon,<br>
+              par tum muskuraayi,<br>
+              aur dard bhi khush ho gaya.<br><br>
+
+              main chahta tha,<br>
+              ke insaaniyat, samajh aur sach likhu,<br>
+              magar tum mili —<br>
+              to har sach tumhara chehra ban gaya.<br><br>
+
+              isliye main kehta hoon,<br>
+              main shayar nahi.<br>
+              kyunki shayar to woh hota hai,<br>
+              jo duniya likhta hai —<br>
+              aur main,<br>
+              sirf tum likhta hoon.<br><br>
+
+              tum meri har rekha ka matlab,<br>
+              tum meri khamoshi ka likha hua sher.<br>
+              tum meri har nazm ka anjaam,<br>
+              aur meri har dua ka pehla lafz.<br><br>
+
+              main shayar nahi…<br>
+              par agar hota —<br>
+              to bhi tumhe hi likhta.
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+        <!-- Poem 2 -->
+        <div class="poem-card">
+          <h3>Phir Tum Mile…</h3>
+          <span>October 2024</span>
+          <div class="poem-preview">
+            phir tum mile, bina khabar,<br>
+             bina sawaal, wohi gali, wohi hawa...
+          </div>
+          <div class="poem-full">
+            <p>
+              phir tum mile,<br>
+              bina khabar, bina sawaal,<br>
+              wohi gali, wohi hawa,<br>
+              par waqt — thoda thaka hua tha aaj.<br><br>
+              na maine kuch kaha, na tumne kuch suna,<br>
+              sirf nigaahein miliin —<br>
+              jaise saalon se soyi hui dua jag gayi ho.<br><br>
+              tumhaari aankhein...<br>
+              ab bhi waisi, gehri,<br>
+              jismein chand bhi doob jaaye toh ujala reh jaaye.<br>
+              main dekhta raha —<br>
+              aur sochta raha,<br>
+              ke inhi palkon ke saaye tale,<br>
+              kabhi maine khuda se tumhe maanga tha.<br><br>
+              tumhaari zulfein,<br>
+              ab bhi usi andheron ka paighaam deti hain,<br>
+              jismein roshni ke saare sabab kho jaate hain.<br>
+              har lehrahat kaanp gayi thi,<br>
+              jab wo tumhare kandhe pe gir kar muskuraayi.<br><br>
+              tumne bas itna kaha —<br>
+              "kaise ho?"<br>
+              aur main…<br>
+              main sirf itna soch paya,<br>
+              ke yehi to poochhna chaahta tha main,<br>
+              saalon se, khud se.<br><br>
+              hawaaon ne tumhara khushbu bhara sawal chhupa liya,<br>
+              aur mere dil ne uska jawab —<br>
+              tumse bhi chhupa liya.<br><br>
+              tum jaane lagi,<br>
+              aur main dekhte reh gaya,<br>
+              jaise waqt ne mujhe fir se chor diya ho,<br>
+              usi pal mein,<br>
+              jahan se maine tumhe khoya tha.<br><br>
+              phir wo mod,<br>
+              phir wo khamoshi,<br>
+              phir wo dil ka halka sa dard…<br>
+              aur main —<br>
+              fir se bejaan muskurahat ke saath,<br>
+              tumhe jaate dekh raha tha.<br><br>
+              tum gayi to hawa ne kaha,<br>
+              "phir kabhi miloge?"<br>
+              maine bas itna kaha —<br>
+              "agar kismat mein likha ho,<br>
+              to phir kisi galti se hi sahi..."
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+        <!-- Poem 3 -->
+        <div class="poem-card">
+          <h3>Uske Sheher Mein</h3>
+          <span>October 2024</span>
+          <div class="poem-preview">
+            A journey through familiar <br> 
+            streets and forgotten memories...
+          </div>
+          <div class="poem-full">
+            <p>
+              uske sheher mein phir aaya hoon main,<br>
+              magar is dafa, mehmaan sa lagta hoon.<br>
+              wo galiyan, wo chaurahe, wo hawaon ka lehja —<br>
+              sab kuch waisa hi hai,<br>
+              sirf main apna nahi raha.<br><br>
+              kabhi yeh sheher mera tha,<br>
+              mere qadam se iski sadkein saans leti thin,<br>
+              aur ab…<br>
+              main guzarta hoon to dhool bhi pehchaanti nahi.<br><br>
+              uske ghar ke samne se guzra aaj,<br>
+              dil ne kaha — “ruk jaa…”<br>
+              magar akal ne samjhaaya,<br>
+              ke ab ye haq nahi raha.<br><br>
+              uski khidki band thi,<br>
+              par parde hile jaise hawa ne kaha ho —<br>
+              wo ab bhi yahin hai.<br>
+              aur main,<br>
+              sirf apni saanson ka mehmaan.<br><br>
+              yaad hai mujhe,<br>
+              is hi sheher ki shaamon mein,<br>
+              uske saath dhoop ko haath mein bhar kar dekha tha,<br>
+              aur kaha tha —<br>
+              “kabhi door gaya to yaad rakhna…”<br>
+              wo hansi thi,<br>
+              aur aaj wo hansi is sheher ke aasmaan pe likhi hai —<br>
+              par mere hisson se mita di gayi.<br><br>
+              main uske sheher mein hoon,<br>
+              par wo mere sheher mein nahi.<br>
+              main uske khayalon mein hoon ya nahi —<br>
+              ye bhi ab poochhne ki ijaazat nahi.<br><br>
+              log kehte hain, waqt badal jaata hai,<br>
+              par main maanta hoon —<br>
+              sheher nahi badalte,<br>
+              bas unmein rehne wale badal jaate hain.<br><br>
+              aur main,<br>
+              uske sheher ka sabse tanha musafir hoon,<br>
+              jo har mod pe apni yaad se takrata hai.<br><br>
+              kash ek baar phir mil jaaye wo,<br>
+              usi purane lehje mein “kaise ho?” poochh le,<br>
+              main keh doon —<br>
+              “theek hoon…”<br>
+              aur jhoot bolte hue bhi,<br>
+              zinda mehsoos kar loon.<br><br>
+              uske sheher mein phir aaya hoon main…<br>
+              magar is baar,<br>
+              sirf itna farq hai —<br>
+              pehle wo yahan thi,<br>
+              aur ab…<br>
+              sirf uska naam,<br>
+              mere saath saans leta hai.
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+        <!-- Poem 4 -->
+        <div class="poem-card">
+          <h3>Mujhe Pasand Hai Tu</h3>
+          <span>October 2024</span>
+          <div class="poem-preview">
+            A heartfelt confession of timeless love — tender, honest, and eternal.
+          </div>
+          <div class="poem-full">
+            <p>
+              mujhe pasand hai tu…<br>
+              bina wajah, bina shart ke.<br>
+              tum aayi…<br>
+              to laga jaise zindagi ne pehli baar saans li ho.<br><br>
+              tumhari aankhein…<br>
+              khuda ki sabse khoobsurat ghalti hain,<br>
+              jinmein main har dafa doobta hoon,<br>
+              aur har dafa… bach jaata hoon.<br><br>
+              tum jab hasti ho na…<br>
+              to lagta hai poori duniya ruk jaaye,<br>
+              aur bas wo ek pal… amar ho jaaye.<br><br>
+              tum door ho ab,<br>
+              magar har subah,<br>
+              tum meri pehli soch hoti ho,<br>
+              aur har raat, meri aakhri dua.<br><br>
+              main roz tumhe yaad karta hoon,<br>
+              bina koshish ke, bina wajah ke,<br>
+              shayad isiliye ke dil…<br>
+              tumhe bhoolna seekh hi nahi paaya.<br><br>
+              aur aaj, bas itna kehna tha —<br>
+              mujhe pasand hai tu.<br>
+              bohot zyada.<br>
+              aur shayad… hamesha rahegi.<br><br>
+              kyunke kuch log mohabbat nahi hote,<br>
+              wo khud mohabbat ban jaate hain.
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+        <!-- Poem 5 -->
+        <div class="poem-card">
+          <h3>Safar</h3>
+          <span>June 2024</span>
+          <div class="poem-preview">On journeys, destinations, and the people we meet along the way.</div>
+          <div class="poem-full">
+            <p>
+              Raaste badalte rahe,<br>
+              manzil wahi rahi.<br>
+              Milte rahe log naye,<br>
+              par tu yaad rahi...
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+        <!-- Poem 6 -->
+        <div class="poem-card">
+          <h3>Barish</h3>
+          <span>May 2024</span>
+          <div class="poem-preview">A drizzle of nostalgia, love, and unspoken emotions.</div>
+          <div class="poem-full">
+            <p>
+              Barish ki boondein keh gayi,<br>
+              kuch adhoori si kahaniyan.<br>
+              Har tapakti boond mein thi,<br>
+              tere naam ki nishaniyan...
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+        <!-- Poem 7 -->
+        <div class="poem-card">
+          <h3>Waqt</h3>
+          <span>April 2024</span>
+          <div class="poem-preview">Because time heals everything — except memories.</div>
+          <div class="poem-full">
+            <p>
+              Waqt ke saath sab badal gaya,<br>
+              bas yaadein wahi rahi.<br>
+              Har naya din laya nayi roshni,<br>
+              par ek saya tera chhup gaya kahi...
+            </p>
+          </div>
+          <button class="toggle-poem">Read More →</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="vintage-footer">
+    © 2025 Abhishek Singh. All rights reserved.
+  </footer>
+
+  <script>
+    document.querySelectorAll('.poem-card .toggle-poem').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.poem-card');
+        card.classList.toggle('expanded');
+        button.textContent = card.classList.contains('expanded') ? 'Read Less ←' : 'Read More →';
+      });
+    });
+  </script>
+
+</body>
+</html>

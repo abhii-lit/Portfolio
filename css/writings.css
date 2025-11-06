@@ -1,0 +1,149 @@
+/* ===== Writings Page ===== */
+.writings-section {
+  max-width: 900px;
+  margin: 6rem auto 3rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.writings-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #5a4634;
+  margin-bottom: 0.5rem;
+}
+
+.writings-section .intro {
+  font-size: 1rem;
+  color: #7a5f47;
+  margin-bottom: 2rem;
+}
+
+/* ===== Writings Grid ===== */
+.writings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.8rem;
+}
+
+/* ===== Poetry Card Styling ===== */
+.writing-card {
+  background: rgba(255, 250, 240, 0.95);
+  border: 1px solid rgba(200, 180, 150, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  font-family: 'Georgia', serif;
+  line-height: 1.4; /* tighter spacing */
+  transition: transform 0.3s ease, background 0.3s ease;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.writing-card:hover {
+  transform: translateY(-4px);
+  background: rgba(255, 250, 240, 1);
+}
+
+.writing-card h3 {
+  font-size: 1.8rem;
+  color: #5a4634;
+  margin-bottom: 0.6rem;
+  font-style: italic;
+}
+
+.writing-card span {
+  font-size: 0.9rem;
+  color: #7a5f47;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.writing-card p,
+.writing-card .full-text p {
+  font-size: 1.05rem;
+  color: #4a3728;
+  margin-bottom: 1rem;
+  white-space: pre-line; /* preserve line breaks */
+  text-align: center;
+}
+
+/* ===== Read More Button ===== */
+.writing-card .read-more {
+  font-weight: 600;
+  color: #8b5e3c;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.writing-card .read-more:hover {
+  color: #d9b88f;
+}
+
+/* ===== Expandable Content ===== */
+.full-text {
+  height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: height 0.5s ease, opacity 0.5s ease, padding 0.5s ease;
+  padding: 0;
+}
+
+.writing-card.expanded .full-text {
+  opacity: 1;
+  padding: 1rem 0;
+  /* height is dynamically set via JS */
+}
+
+.writing-card.expanded .read-more {
+  color: #b27a52;
+}
+
+.writing-card.expanded {
+  max-height: none; /* let the card expand naturally */
+}
+
+
+/* Optional fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .writings-section {
+    margin-top: 5rem;
+  }
+  .writing-card {
+    max-width: 100%;
+  }
+}
+
+/* ===== Sticky Footer Setup ===== */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ===== Footer Styling ===== */
+.vintage-footer {
+  background: #4a3525;
+  color: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+}
